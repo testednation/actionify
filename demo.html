@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Actionify 0.5.0 — demo page</title>
+<style>
+  body{font:16px/1.55 system-ui;max-width:760px;margin:40px auto;padding:0 20px;color:#1c1c22}
+  pre{background:#14141d;color:#e8e8f0;padding:14px;border-radius:0 0 8px 8px;overflow:auto}
+  h2{margin-top:36px}
+  .note{background:#fff7e6;border:1px solid #e8c97a;border-radius:8px;padding:10px 14px}
+</style>
+</head>
+<body>
+<h1><img src="icon.png" alt="" width="40" height="40" style="vertical-align:-8px"> Actionify 0.5.0 — demo</h1>
+<p class="note">This page loads <code>actionify.user.js</code> directly, so everything below is already
+linkified with action buttons. To use it everywhere, install the same file in Tampermonkey/Violentmonkey.
+Nothing ever auto-runs: ▶ asks in the Actionify Runner confirmation dialog first.
+Without the runner installed, ▶ downloads a ready-to-run file / copies the command instead
+(browsers block pages from executing local scripts directly).</p>
+
+<h2>✨ Selection mode — try it</h2>
+<p>Highlight any text on this page with your mouse. A floating action bar appears with the
+right actions for what you selected. Try selecting this whole sentence about
+8882 170 St NW, Edmonton, AB T5T 4J2, or select the script lines below:</p>
+<p>Get-Date<br>Write-Host "selected script"</p>
+<p>Or select: winget install Microsoft.PowerToys</p>
+
+<h2>Torrents</h2>
+<p>Plain-text magnet: magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567&amp;dn=Example+Release</p>
+<p>Bare infohash: 89abcdef0123456789abcdef0123456789abcdef</p>
+
+<h2>Scripts</h2>
+<pre><code class="language-powershell"># harmless demo
+Get-Date
+Write-Host "Hello from Actionify"</code></pre>
+
+<pre><code class="language-powershell">irm https://example.com/install.ps1 | iex</code></pre>
+
+<pre><code class="language-bash">#!/bin/bash
+echo "hello"
+export DEMO=1</code></pre>
+
+<h2>Addresses → Google Maps</h2>
+<p>Meet at 8882 170 St NW, Edmonton, AB T5T 4J2 tomorrow.</p>
+<p>Head office: Suite 200, 123 Main Street, Toronto, ON M4B 1B3</p>
+<p>US example: 1600 Amphitheatre Parkway, Mountain View, CA 94043</p>
+<p>Just a street address also works: 770 Eastern Parkway</p>
+<p>Coordinates work too: 53.5461, -113.4938</p>
+<p>Intersection: 100 Ave &amp; 175 St, Edmonton</p>
+<p>Plus Code: 849VCWC8+R9</p>
+
+<h2>Phones &amp; emails</h2>
+<p>Call +1 (780) 555-1234 or 780.555.1234 x89</p>
+<p>Email noson [at] example [dot] com or plain test@example.com</p>
+
+<h2>Obfuscated URLs (where links are banned)</h2>
+<p>hxxps://example[.]com/download</p>
+<p>mirror at example dot com</p>
+<p>www dot example dot com slash files</p>
+<p>example[dot]com/path · example (dot) org · example . net</p>
+<p>https : // example . com / page</p>
+<p>defanged IP: 192[.]168[.]1[.]1/admin</p>
+
+<h2>Windows / Mac programs &amp; settings</h2>
+<p>Open Control Panel and go to Programs and Features.</p>
+<p>Open Device Manager, Task Manager, or Registry Editor.</p>
+<p>Go to Settings &gt; Bluetooth &amp; devices &gt; Printers &amp; scanners.</p>
+<p>On a Mac, open System Settings, then Privacy &amp; Security, or launch Activity Monitor.</p>
+<p>Open Notepad and paste it there. Run devmgmt.msc if that fails.</p>
+<p>Check Windows Update and Bluetooth settings.</p>
+
+<h2>Everything else</h2>
+<p>Obfuscated link: hxxps://example[.]com/download and plain example[.]org/page</p>
+<p>Windows path: C:\Users\Noson\Downloads\setup.exe</p>
+<p>SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</p>
+<p>Advisory: CVE-2026-12345</p>
+<p>Normal URL stays normal: https://example.com/</p>
+
+<script src="actionify.user.js"></script>
+</body>
+</html>
