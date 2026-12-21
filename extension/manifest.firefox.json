@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "Actionify",
+  "version": "0.5.0",
+  "description": "Linkifies magnets, obfuscated URLs, addresses, phones, emails and Windows/Mac program names \u2014 with selection actions and an optional native runner that confirms before executing. Never auto-runs.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "nativeMessaging",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon32.png",
+    "default_title": "Actionify"
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "actionify@shternware.example",
+      "strict_min_version": "121.0"
+    }
+  }
+}
