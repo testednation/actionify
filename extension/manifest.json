@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Actionify",
+  "version": "0.5.0",
+  "description": "Linkifies magnets, obfuscated URLs, addresses, phones, emails and Windows/Mac program names — with selection actions and an optional native runner that confirms before executing. Never auto-runs.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7NswM60N7eY+nGR4/c5tGrfs9AvRp92O+ljhmZOr+a8O2uVX3rT8sogRlFpnAFeYEkhlMNIvnLFLpOPhudl5XMtXcB36uZGvrlIvpWZIeXX/zMWMaFH5tc5we9jtI7ggQd8CBF0SJ8ZOVZmdQ/nBx0ww3zqo6mbbReg5UGEk7uamABcTUrgDVXq7+k+LlzL4hOsHlHMSZsdUU/TTBxlKtqZOsnTkD2aKPpdIOxnKFql3m4s9E/gdw1Dun1MrQgWm3iAU2Ioml4taVTbgqQbTgGCAiD9dE26QWH+oNXoHUw31dTrEWU5NpC+VvB3dd+4+lHHl3wMNoy4HWT6Kr9MLAQIDAQAB",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["storage", "contextMenus", "nativeMessaging", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_icon": "icons/icon32.png", "default_title": "Actionify" },
+  "options_ui": { "page": "popup.html", "open_in_tab": true },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle", "all_frames": false }
+  ],
+  "browser_specific_settings": {
+    "gecko": { "id": "actionify@shternware.example", "strict_min_version": "121.0" }
+  }
+}
