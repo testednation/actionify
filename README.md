@@ -1,3 +1,5 @@
+<p align="left"><img src="extension/icons/icon128.png" width="96" alt="Actionify icon"></p>
+
 <div align="center">
 
 <img src="icon.png" alt="Actionify icon" width="128" height="128">
@@ -121,3 +123,20 @@ content script (`extension/content.js` is a build-time copy).
 ## License
 MIT — see `LICENSE`. Actionify is a clean-room Linkify-style tool by
 Shternware by Merkosoft.
+
+<!-- latest-release:start -->
+## Latest release: Actionify 0.5.0
+
+Released 2026-12-21. [Release notes](https://gitlab.com/ibay770/actionify/-/releases/v0.5.0)
+
+Downloads:
+- [SHA256SUMS.txt](https://gitlab.com/-/project/90557695/uploads/10a886650951d6bb4676f01aa3eb8fd4/SHA256SUMS.txt)
+- [Actionify-Source-0.5.0.zip](https://gitlab.com/-/project/90557695/uploads/9cabc19fa2d99549af778b9de2fc2945/Actionify-Source-0.5.0.zip)
+- [ActionifyRunner-Portable-0.5.0.zip](https://gitlab.com/-/project/90557695/uploads/f9614b4fc6c46e97b972790b3464626e/ActionifyRunner-Portable-0.5.0.zip)
+- [Actionify-Extension-Firefox-0.5.0.zip](https://gitlab.com/-/project/90557695/uploads/dd5c9579cbc855fbb682837bfcb2d9fa/Actionify-Extension-Firefox-0.5.0.zip)
+- [Actionify-Extension-0.5.0.zip](https://gitlab.com/-/project/90557695/uploads/7886e24aaf32e766d1c790e5978da943/Actionify-Extension-0.5.0.zip)
+- [actionify.user.js](https://gitlab.com/-/project/90557695/uploads/3758cf637e62fb4c118b2b4287752ab7/actionify.user.js)
+
+<!-- latest-release:end -->
+
+**Mirrors:** [GitHub](https://github.com/testednation/actionify) · [GitLab](https://gitlab.com/ibay770/actionify) · [GitFlic](https://gitflic.ru/project/ibay770/actionify)
